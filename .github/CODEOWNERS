@@ -1,0 +1,12 @@
+# Default owners for everything
+*                       @mpaaserrano
+
+# Terraform files require platform team review
+*.tf                    @mpaaserrano
+*.tfvars                @mpaaserrano
+
+# Workflow files require DevOps lead review
+.github/workflows/      @mpaaserrano
+
+# Documentation can be reviewed by anyone on the team
+*.md                    @mpaaserrano
